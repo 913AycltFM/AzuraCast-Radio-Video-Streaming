@@ -44,7 +44,7 @@ font_file = station_base_dir ^ "/media/videostream/font.ttf"
 nowplaying_file = station_base_dir ^ "/config/nowplaying.txt"
 
 # Align text settings
-font_size = "40"
+font_size = "43"
 font_x = "72"
 font_y = "990"
 font_color = "white"
