@@ -20,8 +20,8 @@ font_file = station_base_dir ^ "/media/videostream/font.ttf"
 nowplaying_file = station_base_dir ^ "/config/nowplaying.txt"
 
 # Align text
-font_size = "43"
-font_x = "72"
+font_size = "50"
+font_x = "340"
 font_y = "990"
 font_color = "white"
 
@@ -62,18 +62,16 @@ enc =
     %video.raw(
       codec = "libx264",
       pixel_format = "yuv420p",
-      b = "2500k",
+      b = "300k",
       preset = "superfast",
-      r = 30,
-      g = 60,
-      width = 1920,
-      height = 1080
+      r = 25,
+      g = 50
     ),
     %audio(
       codec = "aac",
       samplerate = 44100,
       channels = 2,
-      b = "320k",
+      b = "96k",
       profile = "aac_low"
     )
   )
