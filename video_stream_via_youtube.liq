@@ -58,20 +58,22 @@ videostream = source.mux.video(video=videostream, radio)
 # Output to YouTube
 enc =
   %ffmpeg(
-    format = "mpegts",
-    %video.raw(
+    format = "flv",
+    %video(
       codec = "libx264",
       pixel_format = "yuv420p",
-      b = "300k",
-      preset = "superfast",
-      r = 25,
-      g = 50
+      b = "2500k",
+      preset = "veryfast",
+      r = 30,
+      g = 60,
+      width = 1920,
+      height = 1080
     ),
     %audio(
       codec = "aac",
       samplerate = 44100,
       channels = 2,
-      b = "96k",
+      b = "320k",
       profile = "aac_low"
     )
   )
