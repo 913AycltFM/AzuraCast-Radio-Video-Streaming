@@ -64,6 +64,7 @@ def add_nowplaying_text(s) =
       fontcolor=font_color,
       textfile=nowplaying_file,
       reload=5,
+      expansion=0,
       bordercolor="black",
       borderw=2,
       shadowcolor="black",
